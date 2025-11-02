@@ -8,12 +8,14 @@ int main() {
 		printf("listNumber[%d] = ",i);
 		scanf("%d",&listNumber[i]);
 	}
+	max = listNumber[0];
+	min = listNumber[0];
 	for (int i = 0; i < n; i++) {
-		max = listNumber[0];
-		if (listNumber[i] > listNumber[0]) {
+		
+		if (listNumber[i] > max) {
 			max = listNumber[i];
 		}
-		else {
+		if (listNumber[i] < min) {
 			min = listNumber[i];
 		}
 	}
